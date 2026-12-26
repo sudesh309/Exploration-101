@@ -1,0 +1,516 @@
+{
+  "words": [
+    {
+      "id": "mama",
+      "word": "Mama",
+      "category": "People",
+      "play": "Say \"Mama is here!\" each time you come back into the room."
+    },
+    {
+      "id": "dada",
+      "word": "Dada",
+      "category": "People",
+      "play": "Point to Dada and ask \"Where's Dada?\" Wait for a look or a point, then cheer."
+    },
+    {
+      "id": "milk",
+      "word": "Milk",
+      "category": "Food",
+      "play": "Before each feed, show the cup and say \"Milk. You want milk!\" Pause before you give it."
+    },
+    {
+      "id": "bye",
+      "word": "Bye-bye",
+      "category": "Social",
+      "play": "Wave and say \"bye-bye\" to people, to the bath water and to the park."
+    },
+    {
+      "id": "ball",
+      "word": "Ball",
+      "category": "Play",
+      "play": "Roll a large soft ball back and forth. Say \"ball\" every time it reaches your baby."
+    },
+    {
+      "id": "up",
+      "word": "Up",
+      "category": "Actions",
+      "play": "Hold out your arms, ask \"Up?\" and wait for raised arms or a sound. Then lift: \"Up!\""
+    },
+    {
+      "id": "nose",
+      "word": "Nose",
+      "category": "Body",
+      "play": "Touch your nose, then your baby's: \"Mama's nose. Your nose!\""
+    },
+    {
+      "id": "dog",
+      "word": "Dog",
+      "category": "Animals",
+      "play": "When you see or hear a dog, stop and point: \"Dog! The dog says woof.\""
+    },
+    {
+      "id": "water",
+      "word": "Water",
+      "category": "Food",
+      "play": "Say \"water\" at the tap, at bath time and at every drink."
+    },
+    {
+      "id": "more",
+      "word": "More",
+      "category": "Social",
+      "play": "Give a little food or one push on the swing, stop, and ask \"More?\" Wait for an answer."
+    },
+    {
+      "id": "shoe",
+      "word": "Shoe",
+      "category": "Home",
+      "play": "Name each shoe as it goes on: \"One shoe. Two shoes. Let's go!\""
+    },
+    {
+      "id": "banana",
+      "word": "Banana",
+      "category": "Food",
+      "play": "Let your baby touch and smell it: \"Banana. Soft banana!\" Mash it or cut it to suit their age."
+    },
+    {
+      "id": "cat",
+      "word": "Cat",
+      "category": "Animals",
+      "play": "Look for cats in the street or in a book. Say \"cat\" and make a soft miaow."
+    },
+    {
+      "id": "hand",
+      "word": "Hand",
+      "category": "Body",
+      "play": "While washing, say \"This hand, and this hand.\" Then clap hands together."
+    },
+    {
+      "id": "down",
+      "word": "Down",
+      "category": "Actions",
+      "play": "Say \"down\" as you put your baby down or go down a step together."
+    },
+    {
+      "id": "light",
+      "word": "Light",
+      "category": "Home",
+      "play": "Let your baby help press the switch: \"Light on! Light off!\""
+    },
+    {
+      "id": "book",
+      "word": "Book",
+      "category": "Play",
+      "play": "Offer two board books and ask \"Which book?\" Let your baby choose and turn the pages."
+    },
+    {
+      "id": "baby",
+      "word": "Baby",
+      "category": "People",
+      "play": "Look in a mirror together: \"Who's that? Baby!\""
+    },
+    {
+      "id": "bird",
+      "word": "Bird",
+      "category": "Animals",
+      "play": "Stand at the window and listen: \"Hear the bird? Tweet tweet.\""
+    },
+    {
+      "id": "hello",
+      "word": "Hello",
+      "category": "Social",
+      "play": "Greet people, toys and the morning: \"Hello, sun! Hello, teddy!\""
+    },
+    {
+      "id": "eyes",
+      "word": "Eyes",
+      "category": "Body",
+      "play": "Cover your eyes and open them: \"Where are my eyes? Here are my eyes!\""
+    },
+    {
+      "id": "apple",
+      "word": "Apple",
+      "category": "Food",
+      "play": "Name it at the shop and at home: \"Red apple.\" Serve it grated or cooked soft, never in hard chunks."
+    },
+    {
+      "id": "open",
+      "word": "Open",
+      "category": "Actions",
+      "play": "Hold a closed box, ask \"Open?\" and wait. Then open it together."
+    },
+    {
+      "id": "car",
+      "word": "Car",
+      "category": "Play",
+      "play": "Point to cars from a safe spot: \"Car! The car goes vroom.\""
+    },
+    {
+      "id": "bed",
+      "word": "Bed",
+      "category": "Home",
+      "play": "Put teddy to bed first: \"Teddy's in bed. Night-night.\""
+    },
+    {
+      "id": "cow",
+      "word": "Cow",
+      "category": "Animals",
+      "play": "In a book or on a walk, find the cow: \"Cow. The cow says moo.\""
+    },
+    {
+      "id": "feet",
+      "word": "Feet",
+      "category": "Body",
+      "play": "During a nappy change, tickle gently: \"Feet! Two little feet.\""
+    },
+    {
+      "id": "give",
+      "word": "Give",
+      "category": "Actions",
+      "play": "Hold out your open hand: \"Give me the cup?\" Say thank you, then give it back."
+    },
+    {
+      "id": "cup",
+      "word": "Cup",
+      "category": "Home",
+      "play": "Play with two plastic cups: \"Your cup. My cup.\" Stack them and knock them down."
+    },
+    {
+      "id": "rice",
+      "word": "Rice",
+      "category": "Food",
+      "play": "At mealtimes, name what is on the plate: \"Rice. Warm rice. Yum!\""
+    },
+    {
+      "id": "go",
+      "word": "Go",
+      "category": "Actions",
+      "play": "Before a push or a roll, say \"Ready... steady...\" and wait. Then \"Go!\""
+    },
+    {
+      "id": "bubbles",
+      "word": "Bubbles",
+      "category": "Play",
+      "play": "Blow bubbles, let your baby pop them, then stop: \"More bubbles?\""
+    },
+    {
+      "id": "fish",
+      "word": "Fish",
+      "category": "Animals",
+      "play": "Find a fish in a book. Open and close your mouth like a fish together."
+    },
+    {
+      "id": "door",
+      "word": "Door",
+      "category": "Home",
+      "play": "Knock before you go through: \"Knock knock. Open the door!\""
+    },
+    {
+      "id": "please",
+      "word": "Please",
+      "category": "Social",
+      "play": "Say it naturally when you ask for something. Your baby learns it by hearing you."
+    },
+    {
+      "id": "tummy",
+      "word": "Tummy",
+      "category": "Body",
+      "play": "After a meal, pat gently: \"Full tummy!\""
+    }
+  ],
+  "activities": [
+    {
+      "id": "bath-talk",
+      "area": "Talking and listening",
+      "title": "Bath commentary",
+      "moment": "Bath time",
+      "steps": "Say what is happening in short sentences: \"Splash! Wash your arm. Pour the water.\" Stay within arm's reach the whole time."
+    },
+    {
+      "id": "action-song",
+      "area": "Talking and listening",
+      "title": "A song with actions",
+      "moment": "Any time",
+      "steps": "Sing any song you know, in any language, with claps or waves. Stop before the last word and see if your baby fills the gap."
+    },
+    {
+      "id": "naming-walk",
+      "area": "Talking and listening",
+      "title": "A slow naming walk",
+      "moment": "Outside",
+      "steps": "Follow your baby's eyes. Name whatever they look at, then wait. Three things are enough."
+    },
+    {
+      "id": "book-chat",
+      "area": "Talking and listening",
+      "title": "Talk about one book",
+      "moment": "Before sleep",
+      "steps": "You don't need to read every word. Point, name, make the sounds, and let your baby turn the pages."
+    },
+    {
+      "id": "copy-me",
+      "area": "Talking and listening",
+      "title": "Copy the baby",
+      "moment": "Any time",
+      "steps": "When your baby makes a sound, make it back and wait. Take turns, like a conversation."
+    },
+    {
+      "id": "family-faces",
+      "area": "Talking and listening",
+      "title": "Family faces",
+      "moment": "Any time",
+      "steps": "Look at printed family photos together. \"Where's Grandma?\" Say who it is and tell one tiny story."
+    },
+    {
+      "id": "first-sounds",
+      "area": "Talking and listening",
+      "title": "What's that sound?",
+      "moment": "Any time",
+      "steps": "Stop when you hear a bus, a bird or the doorbell. Point to your ear: \"Listen! What's that? A bus!\""
+    },
+    {
+      "id": "point-and-tell",
+      "area": "Talking and listening",
+      "title": "Point and tell",
+      "moment": "At home",
+      "steps": "When your baby points, name the thing straight away and add one word: \"Fan. Big fan!\""
+    },
+    {
+      "id": "name-body",
+      "area": "Talking and listening",
+      "title": "Body part song",
+      "moment": "Getting dressed",
+      "steps": "Touch and sing \"head, tummy, knees, toes\". Then ask \"Where's your tummy?\" and wait."
+    },
+    {
+      "id": "story-of-day",
+      "area": "Talking and listening",
+      "title": "The story of today",
+      "moment": "Before sleep",
+      "steps": "Tell your baby three things that happened: \"We saw a dog. You ate banana. Dada came home.\""
+    },
+    {
+      "id": "peekaboo",
+      "area": "Thinking and problem solving",
+      "title": "Peekaboo",
+      "moment": "Any time",
+      "steps": "Hide your face behind a cloth, wait a second, then \"Peekaboo!\" Next, hide a toy and look for it together. This teaches that things still exist when out of sight."
+    },
+    {
+      "id": "in-and-out",
+      "area": "Thinking and problem solving",
+      "title": "In and out",
+      "moment": "Play time",
+      "steps": "Give your baby a bowl and some large blocks. \"In... in... and tip them out!\" Repeat as long as they like it."
+    },
+    {
+      "id": "cup-tower",
+      "area": "Thinking and problem solving",
+      "title": "Build and crash",
+      "moment": "Play time",
+      "steps": "Stack plastic cups: \"Up, up, up... crash!\" Let your baby do the crashing."
+    },
+    {
+      "id": "where-is-it",
+      "area": "Thinking and problem solving",
+      "title": "Where's teddy?",
+      "moment": "Play time",
+      "steps": "Hide a toy under one of two cloths while your baby watches. \"Where's teddy?\" Let them find it."
+    },
+    {
+      "id": "texture-hunt",
+      "area": "Thinking and problem solving",
+      "title": "Soft, rough, cold",
+      "moment": "At home",
+      "steps": "Touch a towel, a wall and a metal spoon together. Use one word for each: \"Soft. Rough. Cold!\""
+    },
+    {
+      "id": "cause-effect",
+      "area": "Thinking and problem solving",
+      "title": "Press and see",
+      "moment": "At home",
+      "steps": "Let your baby press a switch, squeeze a wet sponge or shake a sealed bottle of rice. Say what happened: \"You did it!\" Tape the lid shut."
+    },
+    {
+      "id": "lids-and-pots",
+      "area": "Thinking and problem solving",
+      "title": "Find the lid",
+      "moment": "While cooking",
+      "steps": "On the floor, away from the stove, offer two pots and two lids. Let your baby try, and wait before you help."
+    },
+    {
+      "id": "sort-big-small",
+      "area": "Thinking and problem solving",
+      "title": "Big and small",
+      "moment": "Tidying up",
+      "steps": "Sort socks or cups together: \"Big one here. Small one there.\" Your baby just needs to join in."
+    },
+    {
+      "id": "pull-the-cloth",
+      "area": "Thinking and problem solving",
+      "title": "Pull the cloth",
+      "moment": "Play time",
+      "steps": "Put a toy at the far end of a towel. Show once how pulling the towel brings it closer, then let your baby try."
+    },
+    {
+      "id": "pretend-feed",
+      "area": "Thinking and problem solving",
+      "title": "Feed teddy",
+      "moment": "Play time",
+      "steps": "Offer teddy a spoon: \"Teddy is hungry. Yum!\" Hand over the spoon and see what your baby does."
+    },
+    {
+      "id": "stick-the-shape",
+      "area": "Thinking and problem solving",
+      "title": "Boxes and holes",
+      "moment": "Play time",
+      "steps": "Cut a hole in a box and let your baby post large balls or blocks through it. Ask \"Where did it go?\""
+    },
+    {
+      "id": "kitchen-band",
+      "area": "Moving and coordination",
+      "title": "Kitchen band",
+      "moment": "While cooking",
+      "steps": "On the floor, away from the stove, give your baby a wooden spoon and a pan. Copy their rhythm: loud, soft, stop!"
+    },
+    {
+      "id": "cushion-climb",
+      "area": "Moving and coordination",
+      "title": "Cushion mountain",
+      "moment": "Play time",
+      "steps": "Put firm cushions on the floor to crawl and climb over. Stay close enough to catch."
+    },
+    {
+      "id": "cruise-along",
+      "area": "Moving and coordination",
+      "title": "Walk along the sofa",
+      "moment": "Play time",
+      "steps": "Place a toy at the far end of the sofa so your baby moves along it. Stay beside them."
+    },
+    {
+      "id": "roll-and-chase",
+      "area": "Moving and coordination",
+      "title": "Roll and chase",
+      "moment": "Play time",
+      "steps": "Roll a large ball a short way. Crawl or walk after it together. Once your baby walks well, try a gentle kick."
+    },
+    {
+      "id": "dance-time",
+      "area": "Moving and coordination",
+      "title": "Dance together",
+      "moment": "Any time",
+      "steps": "Play or sing one song. Bounce, sway, stop, start. Copy any move your baby makes."
+    },
+    {
+      "id": "finger-food",
+      "area": "Moving and coordination",
+      "title": "Pick it up",
+      "moment": "At mealtimes",
+      "steps": "Offer small, soft pieces such as well-cooked carrot or ripe banana for your baby to pick up. Sit with them the whole time."
+    },
+    {
+      "id": "scribble",
+      "area": "Moving and coordination",
+      "title": "First scribbles",
+      "moment": "Play time",
+      "steps": "Tape paper to the table and offer one chunky, non-toxic crayon. Any mark is a success."
+    },
+    {
+      "id": "push-the-box",
+      "area": "Moving and coordination",
+      "title": "Push the box",
+      "moment": "Play time",
+      "steps": "Let your baby push a sturdy, heavy box or laundry basket across the floor. Clear the way first."
+    },
+    {
+      "id": "outdoor-feel",
+      "area": "Moving and coordination",
+      "title": "Barefoot outside",
+      "moment": "Outside",
+      "steps": "Let your baby stand or crawl on clean grass or sand. Check for sharp things first and let them set the pace."
+    },
+    {
+      "id": "splash-pour",
+      "area": "Moving and coordination",
+      "title": "Pour and splash",
+      "moment": "Bath time",
+      "steps": "Give two plastic cups to fill and pour. Stay within arm's reach the whole time."
+    },
+    {
+      "id": "two-choices",
+      "area": "Behaviour and feelings",
+      "title": "This one or that one?",
+      "moment": "Getting dressed",
+      "steps": "Hold up two things and name both: \"Red socks or blue socks?\" Wait five seconds. A look or a reach counts as an answer."
+    },
+    {
+      "id": "tidy-up",
+      "area": "Behaviour and feelings",
+      "title": "Helping hands",
+      "moment": "End of the day",
+      "steps": "Ask for one simple thing: \"Put the ball in the box.\" Show it with your hand first. Thank them warmly."
+    },
+    {
+      "id": "name-feelings",
+      "area": "Behaviour and feelings",
+      "title": "Name the feeling",
+      "moment": "When upset",
+      "steps": "Get down to their level: \"You're sad. The ball rolled away.\" Hold them first; fix the problem second."
+    },
+    {
+      "id": "yes-instead",
+      "area": "Behaviour and feelings",
+      "title": "Show the yes",
+      "moment": "Any time",
+      "steps": "Instead of only \"no\", show what is allowed: \"Not the plant. You can bang this pan.\" Move your baby gently and stay calm."
+    },
+    {
+      "id": "catch-good",
+      "area": "Behaviour and feelings",
+      "title": "Notice the good",
+      "moment": "Any time",
+      "steps": "Say exactly what you liked, right away: \"You gave me the cup. Thank you!\""
+    },
+    {
+      "id": "my-turn",
+      "area": "Behaviour and feelings",
+      "title": "My turn, your turn",
+      "moment": "Play time",
+      "steps": "Roll a ball or tap a drum in turns: \"My turn. Your turn!\" Keep each wait very short."
+    },
+    {
+      "id": "same-goodnight",
+      "area": "Behaviour and feelings",
+      "title": "The same goodnight",
+      "moment": "Before sleep",
+      "steps": "Do the same three calm things in the same order every night, such as wash, book, song."
+    },
+    {
+      "id": "gentle-hands",
+      "area": "Behaviour and feelings",
+      "title": "Gentle hands",
+      "moment": "Any time",
+      "steps": "Take your baby's hand and stroke your arm or a soft toy: \"Gentle.\" Repeat it calmly after any hitting or pulling."
+    },
+    {
+      "id": "short-goodbye",
+      "area": "Behaviour and feelings",
+      "title": "A proper goodbye",
+      "moment": "When you leave",
+      "steps": "Don't slip away. Hug, say \"Bye-bye, I'll be back,\" and go. Say \"I'm back!\" when you return."
+    },
+    {
+      "id": "five-minutes",
+      "area": "Behaviour and feelings",
+      "title": "Five minutes, baby leads",
+      "moment": "Play time",
+      "steps": "Put your phone in another room. Follow whatever your baby plays with and don't correct anything."
+    },
+    {
+      "id": "next-warning",
+      "area": "Behaviour and feelings",
+      "title": "What happens next",
+      "moment": "Between activities",
+      "steps": "Warn before a change: \"One more splash, then towel.\" Then do exactly that."
+    }
+  ]
+}

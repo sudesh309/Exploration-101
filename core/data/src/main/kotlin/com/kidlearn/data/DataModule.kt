@@ -1,6 +1,7 @@
 package com.kidlearn.data
 
 import android.content.Context
+import com.kidlearn.content.baby.FileBabyWordsRepository
 import com.kidlearn.content.install.CourseStore
 import com.kidlearn.data.db.KidLearnDatabase
 import com.kidlearn.data.repository.FileCourseRepository
@@ -11,6 +12,7 @@ import com.kidlearn.data.repository.RoomProgressRepository
 import com.kidlearn.data.source.NetworkStatus
 import com.kidlearn.data.source.PackSources
 import com.kidlearn.domain.model.InstallOutcome
+import com.kidlearn.domain.repository.BabyWordsRepository
 import com.kidlearn.domain.repository.Clock
 import com.kidlearn.domain.repository.ContentSync
 import com.kidlearn.domain.repository.CourseRepository
@@ -51,6 +53,11 @@ class DataModule(context: Context, private val clock: Clock = Clock.SYSTEM) {
     }
     val contentSync: ContentSync by lazy {
         RemoteContentSync(courses, syncPrefs, File(appContext.cacheDir, "downloads"), io)
+    }
+    val babyWords: BabyWordsRepository by lazy {
+        FileBabyWordsRepository(File(appContext.filesDir, "baby/journal.json"), io) {
+            appContext.assets.open("baby/words.json").bufferedReader().use { it.readText() }
+        }
     }
     val questionUploader: QuestionUploader by lazy { GitHubQuestionUploader(io, clock) }
 

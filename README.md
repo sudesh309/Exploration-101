@@ -20,6 +20,8 @@ pack, with no code changes.
   **Download now** fetches from both and installs new or updated courses.
 * **Learner profiles:** each child has their own profile with progress tracking, marks,
   grades and stars, broken down by subject, course and quiz.
+* **Baby words (about 9 to 24 months):** a page for *parents*, not for the baby. It suggests three words a
+  week and four screen-free activities a day (talking, thinking, moving, behaviour), and keeps a journal of first words. See [docs/BABY_WORDS.md](docs/BABY_WORDS.md).
 * **Built for 3 GB phones:** see [Performance](#performance-on-low-end-phones).
 
 ## Project structure
@@ -40,6 +42,7 @@ feature/results      Marks and grades report
 feature/importer     Import/update/remove course packs
 feature/questions    The kids' questions log: list, share, upload
 feature/sync         Grown-ups settings: GitHub / Google Drive sources and "Download now"
+feature/babywords    Parent guide and word journal for 1-year-olds (no baby-facing screens)
 tools/packer         Command-line tool for content authors: validate and zip a course folder
 sample-content/      Source folders of the bundled sample courses
 ```

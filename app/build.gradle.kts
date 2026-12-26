@@ -52,6 +52,7 @@ dependencies {
     implementation(project(":feature:importer"))
     implementation(project(":feature:questions"))
     implementation(project(":feature:sync"))
+    implementation(project(":feature:babywords"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)

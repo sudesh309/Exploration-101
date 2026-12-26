@@ -35,6 +35,7 @@ fun SyncScreen(
     onBack: () -> Unit,
     onManageCourses: () -> Unit,
     onOpenQuestions: () -> Unit,
+    onOpenBabyWords: () -> Unit,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     Scaffold(topBar = { KidTopBar("Grown-ups: courses & sharing", onBack = onBack) }) { padding ->
@@ -113,6 +114,7 @@ fun SyncScreen(
                     HorizontalDivider()
                     OutlinedButton(onClick = onOpenQuestions, modifier = Modifier.fillMaxWidth()) { Text("🙋 Kids' questions: share or upload") }
                     OutlinedButton(onClick = onManageCourses, modifier = Modifier.fillMaxWidth()) { Text("📦 Add from file / link, remove courses") }
+                    OutlinedButton(onClick = onOpenBabyWords, modifier = Modifier.fillMaxWidth()) { Text("👶 Baby words (for parents of 1-year-olds)") }
                 }
             }
         }

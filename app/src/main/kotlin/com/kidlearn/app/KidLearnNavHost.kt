@@ -18,6 +18,8 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.kidlearn.feature.babywords.BabyWordsScreen
+import com.kidlearn.feature.babywords.BabyWordsViewModel
 import com.kidlearn.feature.catalog.CourseScreen
 import com.kidlearn.feature.catalog.CourseViewModel
 import com.kidlearn.feature.catalog.HomeScreen
@@ -49,8 +51,10 @@ private object Routes {
     const val IMPORT = "import"
     const val QUESTIONS = "questions"
     const val GROWN_UPS = "grown-ups"
+    const val BABY_WORDS = "baby-words?unlocked={unlocked}"
 
     fun editProfile(id: Long?) = "profile/edit" + (id?.let { "?id=$it" } ?: "")
+    fun babyWords(unlocked: Boolean) = "baby-words?unlocked=$unlocked"
     fun course(courseId: String) = "course/$courseId"
     fun lesson(courseId: String, lessonId: String) = "lesson/$courseId/$lessonId"
 }
@@ -78,6 +82,7 @@ fun KidLearnNavHost(container: AppContainer, sharedPack: Uri?) {
                 },
                 onAdd = { nav.navigate(Routes.editProfile(null)) },
                 onEdit = { nav.navigate(Routes.editProfile(it.id)) },
+                onOpenBabyWords = { nav.navigate(Routes.babyWords(unlocked = false)) },
             )
         }
         composable(Routes.EDIT_PROFILE, arguments = listOf(navArgument("id") { type = NavType.LongType; defaultValue = -1L })) { entry ->
@@ -156,6 +161,19 @@ fun KidLearnNavHost(container: AppContainer, sharedPack: Uri?) {
                     onBack = { nav.popBackStack() },
                     onManageCourses = { nav.navigate(Routes.IMPORT) },
                     onOpenQuestions = { nav.navigate(Routes.QUESTIONS) },
+                    onOpenBabyWords = { nav.navigate(Routes.babyWords(unlocked = true)) },
+                )
+            }
+        }
+        composable(Routes.BABY_WORDS, arguments = listOf(navArgument("unlocked") { type = NavType.BoolType; defaultValue = false })) { entry ->
+            // Written for the grown-up, so it has the same check unless they already passed it.
+            var unlocked by rememberSaveable { mutableStateOf(entry.arguments?.getBoolean("unlocked") == true) }
+            if (!unlocked) {
+                GrownUpGate(onPassed = { unlocked = true }, onCancel = { nav.popBackStack() })
+            } else {
+                BabyWordsScreen(
+                    viewModel = viewModel { BabyWordsViewModel(container.babyWords) },
+                    onBack = { nav.popBackStack() },
                 )
             }
         }

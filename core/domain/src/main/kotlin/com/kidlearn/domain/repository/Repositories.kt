@@ -1,5 +1,7 @@
 package com.kidlearn.domain.repository
 
+import com.kidlearn.domain.model.BabyContent
+import com.kidlearn.domain.model.BabyJournal
 import com.kidlearn.domain.model.Course
 import com.kidlearn.domain.model.CoursePackSource
 import com.kidlearn.domain.model.CourseSummary
@@ -80,4 +82,11 @@ interface ContentSync {
 /** Sends the question log somewhere a teacher/parent can read it. */
 interface QuestionUploader {
     suspend fun upload(questions: List<KidQuestion>, settings: SyncSettings, deviceId: String): UploadResult
+}
+
+/** First words for babies: guidance for grown-ups plus the family's own word journal. */
+interface BabyWordsRepository {
+    suspend fun content(): BabyContent
+    fun observeJournal(): Flow<BabyJournal>
+    suspend fun updateJournal(transform: (BabyJournal) -> BabyJournal)
 }

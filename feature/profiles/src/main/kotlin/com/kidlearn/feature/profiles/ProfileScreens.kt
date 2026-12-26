@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.material.icons.Icons
@@ -20,6 +21,7 @@ import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Slider
@@ -47,6 +49,7 @@ fun ProfilesScreen(
     onSelect: (Profile) -> Unit,
     onAdd: () -> Unit,
     onEdit: (Profile) -> Unit,
+    onOpenBabyWords: () -> Unit,
 ) {
     val profiles by viewModel.state.collectAsStateWithLifecycle()
     var toDelete by remember { mutableStateOf<Profile?>(null) }
@@ -76,6 +79,11 @@ fun ProfilesScreen(
                         Text("➕", style = MaterialTheme.typography.headlineLarge)
                         Text("New learner", style = MaterialTheme.typography.titleMedium)
                     }
+                }
+            }
+            item(key = "baby", span = { GridItemSpan(maxLineSpan) }) {
+                OutlinedButton(onClick = onOpenBabyWords, modifier = Modifier.fillMaxWidth()) {
+                    Text("Baby words: a guide for parents of 1-year-olds", textAlign = TextAlign.Center)
                 }
             }
         }

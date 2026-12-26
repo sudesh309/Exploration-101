@@ -30,6 +30,7 @@ class AppContainer(context: Context) {
     val progress get() = data.progress
     val questions get() = data.questions
     val syncSettings get() = data.syncSettings
+    val babyWords get() = data.babyWords
     val contentSync get() = data.contentSync
     val session = SessionStore(context)
 
